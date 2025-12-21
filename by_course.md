@@ -1,0 +1,87 @@
+## CONDIMENT
+#### GRAVY
+- [Argo Gravy](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/argo_gravy.md)
+
+#### MARINADE
+- [Spicy Marinade for Chicken](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/spicy_marinade_for_chicken.md)
+
+## BEVERAGE
+#### SMOOTHIE
+- [Cool and Creamy Mixed Berry Smoothie](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/cool_and_creamy_mixed_berry_smoothie.md)
+
+#### HOT CHOCOLATE
+- [Favorite Hot Chocolate](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/favorite_hot_chocolate.md)
+- ["Perfectly Chocolate" Hot Chocolate](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/perfectly_chocolate_hot_chocolate.md)
+
+## APPETIZER
+#### BISCUITS
+- [Old-Fashioned Biscuits](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/old_fashioned_biscuits.md)
+
+#### MEATBALLS
+- [Sweet & Sour Meatballs](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/sweet_sour_meatballs.md)
+
+#### FRUIT
+- [Glazed Cinnamon Apples](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/glazed_cinnamon_apples.md)
+
+## MAIN COURSE
+#### CASSEROLE
+- [Chicken-Alfredo Biscuit Bake](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/chicken_alfredo_biscuit_bake.md)
+- [Chicken-Potato Nugget Casserole](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/chicken_potato_nugget_casserole.md)
+- [Easy Cheddar Chicken Potpie](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/cheddar_chicken_potpie.md)
+
+#### ENTREES
+- [Balsamic Chicken and Peppers](https://github.com/burghenby/recipe-archive/blob/5525fe29f297fd59ce12ee870b8c46d4692be9f5/recipes/recipe-cards/balsamic_chicken_and_peppers.md)
+- [Breaded Chicken Cutlets with Sage](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/breaded_chicken_cutlets_sage.md)
+- [Chicken a la King](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/chicken_a_la_king.md)
+- [Slow Cooker Pot Roast](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/slow_cooker_pot_roast.md)
+- [Steamed Crabs](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/steamed_crabs.md)
+- [Steamed Shrimp](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/steamed_shrimp.md)
+- [Teriyaki Pork Fried Rice Dinner](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/teriyaki_pork_fried_rice.md)
+
+#### NOODLES
+- [Tasty Ramen Noodle Salad](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/ramen_noodle_salad.md)
+
+#### PASTA
+- [One Pot Mac & Cheese](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/one_pot_macaroni_and_cheese.md)
+- [Shrimp and Tomatoes on Angel Hair](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/shrimp_and_tomatoes_on_angel_hair.md)
+
+#### SOUP & STEW
+- [Chicken and Sausage Jambalaya (pre-2019)](https://github.com/burghenby/recipe-archive/blob/ca7e357e29b41fcc0425efafb562e5dbbde04c5f/recipes/container-recipes/chicken_sausage_jambalaya_1.md)
+- [Chicken and Sausage Jambalaya (post-2019)](https://github.com/burghenby/recipe-archive/blob/ca7e357e29b41fcc0425efafb562e5dbbde04c5f/recipes/container-recipes/chicken_sausage_jambalaya_2.md)
+- [Chunky Beef Vegetable Soup](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/chunky_beef_vegetable_soup.md)
+- [(Slow Cooker) Game Day Chili (pre-2019)](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/game_day_chili_1.md)
+- [Game Day Chili (post-2019)](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/game_day_chili_2.md)
+- [Mexican Beef Stew](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/mexican_beef_stew.md)
+- [Quick Chicken Noodle Soup](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/quick_chicken_noodle_soup.md)
+- [Red and White Chili](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/red_white_chili.md)
+- [White Chili](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/white_chili.md)
+
+## DESSERT
+#### BROWNIES
+- [Chewy Cocoa Brownies](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/chewy_cocoa_brownies.md)
+
+#### CAKE
+- ["Perfectly Chocolate" Chocolate Cake](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/perfectly_chocolate_chocolate_cake.md)
+#### CHEESECAKE
+- [It's-a-Snap Cheesecake](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/its_a_snap_cheesecake.md)
+
+#### COOKIE
+- [Double Chocolate Cookies](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/double_chocolate_cookies.md)
+- [Oatmeal Scotchies](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/oatmeal_scotchies.md)
+- [Premier White Chip Chocolate Cookies](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/white_chip_chocolate_cookies.md)
+
+#### FROSTING
+- ["Perfectly Chocolate" Chocolate Frosting](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/perfectly_chocolate_chocolate_frosting.md)
+- [Vanilla Buttercream Frosting](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/vanilla_buttercream_frosting.md)
+
+#### GELATIN
+- [Fruit Juice Knox Blox](https://github.com/burghenby/recipe-archive/blob/d858ea22914f0ebcdb35bfca3beb6b2a16263897/recipes/container-recipes/fruit_juice_knox_blox.md)
+
+#### MERINGUE
+- [Meringue](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/meringue.md)
+
+#### PIE
+- [Coconut Cream Meringue Pie](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/coconut_cream_meringue_pie.md)
+
+#### TRIFLE
+- [Easy Strawberry Shortcake Trifle](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/easy_strawberry_shortcake_trifle.md)
