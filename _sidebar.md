@@ -10,9 +10,9 @@
 | -- | -- | [Y] | [Z] | -- | -- |
 
 # [Alphabetically by Course and Type](by_course.md)
-- [Condiment](by_course.md/#condiment)
-  - [Gravy](by_course.md/#gravy)
-  - [Marinade](by_course.md/#marinade)
+- [Condiment](/by_course.md/#condiment)
+  - [Gravy](/by_course.md/#gravy)
+  - [Marinade](/by_course.md/#marinade)
 - [Beverage](by_course.md/#beverage)
   - [Smoothie](by_course.md/#smoothie)
   - [Hot Chocolate](by_course.md/#hot-chocolate)
