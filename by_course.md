@@ -42,8 +42,10 @@
 - [Tasty Ramen Noodle Salad](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/ramen_noodle_salad.md)
 
 #### PASTA
+- [One-Pot Andouille Sausage Skillet Pasta](https://github.com/burghenby/recipe-archive/blob/3319d91b0d6cd8dd67cff3da82075a2bde0ab7a7/recipes/my-cookbook/main-courses/one-pot_andouile_skillet.md)
 - [One Pot Mac & Cheese](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/one_pot_macaroni_and_cheese.md)
 - [Shrimp and Tomatoes on Angel Hair](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/shrimp_and_tomatoes_on_angel_hair.md)
+- [Simple Southern Mac & Cheese](https://github.com/burghenby/recipe-archive/blob/3319d91b0d6cd8dd67cff3da82075a2bde0ab7a7/recipes/my-cookbook/main-courses/mac_and_cheese.md)
 
 #### SOUP & STEW
 - [Chicken and Sausage Jambalaya (pre-2019)](https://github.com/burghenby/recipe-archive/blob/ca7e357e29b41fcc0425efafb562e5dbbde04c5f/recipes/container-recipes/chicken_sausage_jambalaya_1.md)
@@ -69,6 +71,9 @@
 - [Double Chocolate Cookies](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/double_chocolate_cookies.md)
 - [Oatmeal Scotchies](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/oatmeal_scotchies.md)
 - [Premier White Chip Chocolate Cookies](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/white_chip_chocolate_cookies.md)
+- [Pudding Cookies](https://github.com/burghenby/recipe-archive/blob/3319d91b0d6cd8dd67cff3da82075a2bde0ab7a7/recipes/my-cookbook/baking-recipes/pudding_cookies.md)
+- [Snowball Cookies](https://github.com/burghenby/recipe-archive/blob/3319d91b0d6cd8dd67cff3da82075a2bde0ab7a7/recipes/my-cookbook/baking-recipes/snowball_cookies.md)
+- [Wedding Cookies](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/wedding_cookies.md)
 
 #### FROSTING
 - ["Perfectly Chocolate" Chocolate Frosting](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/perfectly_chocolate_chocolate_frosting.md)
