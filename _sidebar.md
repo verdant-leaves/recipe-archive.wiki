@@ -1,5 +1,5 @@
 # Table of Contents
-- [Home](Recipe-Archive-Cookbook-Wiki.md)
+- [Home](home.md)
 
 # [Alphabetically by Recipe Name](by_recipe_name.md)
 | [A] | [B]| [C] | [D] | [E] | [F] |
