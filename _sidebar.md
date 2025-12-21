@@ -1,5 +1,5 @@
 # Table of Contents
-- [Home](home.md)
+- [Home](https://github.com/burghenby/recipe-archive/wiki)
 
 # [Alphabetically by Recipe Name](by_recipe_name.md)
 | [A] | [B]| [C] | [D] | [E] | [F] |
