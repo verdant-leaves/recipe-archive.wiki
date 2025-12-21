@@ -10,7 +10,6 @@
 | -- | -- | [Y] | [Z] | -- | -- |
 
 # [Alphabetically by Course and Type](by_course.md)
-<details>
 - [Condiment](by_course.md/#condiment)
   - [Gravy](by_course.md/#gravy)
   - [Marinade](by_course.md/#marinade)
@@ -37,10 +36,8 @@
   - [Meringue](by_course.md/#meringue)
   - [Pie](by_course.md/#pie)
   - [Trifle](by_course.md/#trifle)
-</details>
 
 # [Alphabetically by Primary Ingredient](by_ingredient.md)
-<details>
 - [Apple](by_ingredient.md/#apple)
 - [Beef](by_ingredient.md/#beef)
 - [Berries](by_ingredient.md/#berries)
@@ -62,5 +59,4 @@
 - [Strawberry](by_ingredient.md/#strawberry)
 - [Sugar](by_ingredient.md/#sugar)
 - [White Chocolate](by_ingredient.md/#white-chocolate)
-</details>
 
