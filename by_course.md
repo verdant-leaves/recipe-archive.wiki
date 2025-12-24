@@ -1,9 +1,19 @@
 ## CONDIMENT
+#### BUTTER
+- [Homemade Butter](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/homemade_butter.md)
+
+#### DIPS
+- [Hummus](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/hummus.md)
+
 #### GRAVY
 - [Argo Gravy](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/argo_gravy.md)
 
 #### MARINADE
 - [Spicy Marinade for Chicken](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/spicy_marinade_for_chicken.md)
+
+#### SAUCE
+- [Cheese Sauce](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/cheese_sauce.md)
+- [Homemade Alfredo Sauce](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/alfredo_sauce.md)
 
 ## BEVERAGE
 #### SMOOTHIE

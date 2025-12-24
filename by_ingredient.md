@@ -20,6 +20,7 @@
 
 ## C
 #### CHEESE
+- [Cheese Sauce](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/cheese_sauce.md)
 - [One Pot Mac & Cheese](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/one_pot_macaroni_and_cheese.md)
 #### CHICKEN
 - [Balsamic Chicken and Peppers](https://github.com/burghenby/recipe-archive/blob/5525fe29f297fd59ce12ee870b8c46d4692be9f5/recipes/recipe-cards/balsamic_chicken_and_peppers.md)
@@ -34,6 +35,8 @@
 - [Red and White Chili](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/red_white_chili.md)
 - [Spicy Marinade for Chicken](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/spicy_marinade_for_chicken.md)
 - [White Chili](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/white_chili.md)
+#### CHICKPEAS
+- [Hummus](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/hummus.md)
 #### CHOCOLATE
 - [Chewy Cocoa Brownies](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/chewy_cocoa_brownies.md)
 - [Double Chocolate Cookies](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/double_chocolate_cookies.md)
@@ -59,6 +62,9 @@
 ## G
 
 ## H
+#### HEAVY CREAM
+- [Homemade Alfredo Sauce](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/alfredo_sauce.md)
+- [Homemade Butter](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/homemade_butter.md)
 
 ## I
 

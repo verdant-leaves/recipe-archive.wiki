@@ -11,6 +11,7 @@ _**Unlinked Recipes have placeholder files and still need to be added**_
 
 ## C
 - Cake-Mix Cookies
+- [Cheese Sauce](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/cheese_sauce.md)
 - [Chicken a la King](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/chicken_a_la_king.md)
 - [Chicken and Sausage Jambalaya (pre-2019)](https://github.com/burghenby/recipe-archive/blob/ca7e357e29b41fcc0425efafb562e5dbbde04c5f/recipes/container-recipes/chicken_sausage_jambalaya_1.md)
 - [Chicken and Sausage Jambalaya (post-2019)](https://github.com/burghenby/recipe-archive/blob/ca7e357e29b41fcc0425efafb562e5dbbde04c5f/recipes/container-recipes/chicken_sausage_jambalaya_2.md)
@@ -47,6 +48,9 @@ _**Unlinked Recipes have placeholder files and still need to be added**_
 - [Glazed Cinnamon Apples](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/glazed_cinnamon_apples.md)
 
 ## H
+- [Homemade Alfredo Sauce](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/alfredo_sauce.md)
+- [Homemade Butter](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/homemade_butter.md)
+- [Hummus](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/hummus.md)
 
 ## I
 - [It's-a-Snap Cheesecake](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/its_a_snap_cheesecake.md)

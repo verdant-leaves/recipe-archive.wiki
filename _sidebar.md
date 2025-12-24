@@ -1,6 +1,8 @@
 # Table of Contents
 - [Home](https://github.com/burghenby/recipe-archive/wiki)
 
+# Reference Section
+
 # [Alphabetically by Recipe Name](https://github.com/burghenby/recipe-archive/wiki/by_recipe_name)
 | [A](https://github.com/burghenby/recipe-archive/wiki/by_recipe_name/#a) | [B](https://github.com/burghenby/recipe-archive/wiki/by_recipe_name/#b)      | [C](https://github.com/burghenby/recipe-archive/wiki/by_recipe_name/#c) | [D](https://github.com/burghenby/recipe-archive/wiki/by_recipe_name/#d) | [E](https://github.com/burghenby/recipe-archive/wiki/by_recipe_name/#e) | [F](https://github.com/burghenby/recipe-archive/wiki/by_recipe_name/#f) |
 |-------------------------------------------------------------------------|-------------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|
@@ -11,8 +13,11 @@
 
 # [Alphabetically by Course and Type](https://github.com/burghenby/recipe-archive/wiki/by_course)
 - [Condiment](https://github.com/burghenby/recipe-archive/wiki/by_course/#condiment)
+  - [Butter](https://github.com/burghenby/recipe-archive/wiki/by_course/#butter)
+  - [Dips](https://github.com/burghenby/recipe-archive/wiki/by_course/#dips)
   - [Gravy](https://github.com/burghenby/recipe-archive/wiki/by_course/#gravy)
   - [Marinade](https://github.com/burghenby/recipe-archive/wiki/by_course/#marinade)
+  - [Sauce](https://github.com/burghenby/recipe-archive/wiki/by_course/#sauce)
 - [Beverage](https://github.com/burghenby/recipe-archive/wiki/by_course/#beverage)
   - [Smoothie](https://github.com/burghenby/recipe-archive/wiki/by_course/#smoothie)
   - [Hot Chocolate](https://github.com/burghenby/recipe-archive/wiki/by_course/#hot-chocolate)
@@ -44,11 +49,13 @@
 - [Broth](https://github.com/burghenby/recipe-archive/wiki/by_ingredient/#broth)
 - [Cheese](https://github.com/burghenby/recipe-archive/wiki/by_ingredient/#cheese)
 - [Chicken](https://github.com/burghenby/recipe-archive/wiki/by_ingredient/#chicken)
+- [Chickpeas](https://github.com/burghenby/recipe-archive/wiki/by_ingredient/#chickpeas)
 - [Chocolate](https://github.com/burghenby/recipe-archive/wiki/by_ingredient/#chocolate)
 - [Coconut](https://github.com/burghenby/recipe-archive/wiki/by_ingredient/#coconut)
 - [Crabs](https://github.com/burghenby/recipe-archive/wiki/by_ingredient/#crabs)
 - [Cream Cheese](https://github.com/burghenby/recipe-archive/wiki/by_ingredient/#cream-cheese)
 - [Flour](https://github.com/burghenby/recipe-archive/wiki/by_ingredient/#flour)
+- [Heavy Cream](https://github.com/burghenby/recipe-archive/wiki/by_ingredient/#heavy-cream)
 - [Meatballs](https://github.com/burghenby/recipe-archive/wiki/by_ingredient/#meatballs)
 - [Oatmeal](https://github.com/burghenby/recipe-archive/wiki/by_ingredient/#oatmeal)
 - [Pasta](https://github.com/burghenby/recipe-archive/wiki/by_ingredient/#pasta)
