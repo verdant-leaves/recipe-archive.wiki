@@ -13,6 +13,7 @@
 
 #### SAUCE
 - [Cheese Sauce](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/cheese_sauce.md)
+- [Cucumber Sauce](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/cucumber-sauce.md)
 - [Homemade Alfredo Sauce](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/alfredo_sauce.md)
 
 ## BEVERAGE
@@ -31,7 +32,9 @@
 - [Sweet & Sour Meatballs](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/sweet_sour_meatballs.md)
 
 #### FRUIT
+- [Baked Pears](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/baked-pears.md)
 - [Glazed Cinnamon Apples](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/glazed_cinnamon_apples.md)
+- [Peach Whip](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/peach-whip.md)
 
 ## MAIN COURSE
 #### CASSEROLE
@@ -43,9 +46,12 @@
 - [Balsamic Chicken and Peppers](https://github.com/burghenby/recipe-archive/blob/5525fe29f297fd59ce12ee870b8c46d4692be9f5/recipes/recipe-cards/balsamic_chicken_and_peppers.md)
 - [Breaded Chicken Cutlets with Sage](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/breaded_chicken_cutlets_sage.md)
 - [Chicken a la King](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/chicken_a_la_king.md)
+- [Roasted Salmon Steak](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/container-recipes/roasted-salmon-steak.md)
 - [Slow Cooker Pot Roast](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/slow_cooker_pot_roast.md)
+- [Spaghetti with Meatballs](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/container-recipes/spaghetti-w-meatballs.md)
 - [Steamed Crabs](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/steamed_crabs.md)
 - [Steamed Shrimp](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/steamed_shrimp.md)
+- [Tandoori Chicken Wrap](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/container-recipes/tandoori-chicken-wrap.md)
 - [Teriyaki Pork Fried Rice Dinner](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/teriyaki_pork_fried_rice.md)
 
 #### NOODLES
@@ -66,6 +72,7 @@
 - [Mexican Beef Stew](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/mexican_beef_stew.md)
 - [Quick Chicken Noodle Soup](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/quick_chicken_noodle_soup.md)
 - [Red and White Chili](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/red_white_chili.md)
+- [Short Rib Stew](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/container-recipes/short-rib-stew.md)
 - [White Chili](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/white_chili.md)
 
 ## DESSERT
@@ -73,15 +80,27 @@
 - [Chewy Cocoa Brownies](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/chewy_cocoa_brownies.md)
 
 #### CAKE
+- [Blueberry Coffee Cake](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/blueberry_coffee_cake.md)
+- [Cake-Mix Cookies](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/cake_mix_to_cookie.md)
+- [Chess Cakes](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/chess-cakes.md)
 - ["Perfectly Chocolate" Chocolate Cake](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/perfectly_chocolate_chocolate_cake.md)
+
+#### CANDY
+- [Candy without Sugar](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/candy-without-sugar.md)
+
 #### CHEESECAKE
 - [It's-a-Snap Cheesecake](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/its_a_snap_cheesecake.md)
 
 #### COOKIE
+- [Brown Sugar Cookies](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/brown_sugar_cookies.md)
+- [Chocolate Chip Cookies - Base](https://github.com/burghenby/recipe-archive/blob/641b19045875abbb4884ad893c39f0354d42d040/recipes/my-cookbook/baking-recipes/foundation_chocolate_chip_cookies.md)
+- [Chunky Chocolate Cookies](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/chunky_chocolate_cookies.md)
+- [Crisps](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/crisps.md)
 - [Double Chocolate Cookies](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/double_chocolate_cookies.md)
 - [Oatmeal Scotchies](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/oatmeal_scotchies.md)
 - [Premier White Chip Chocolate Cookies](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/white_chip_chocolate_cookies.md)
 - [Pudding Cookies](https://github.com/burghenby/recipe-archive/blob/3319d91b0d6cd8dd67cff3da82075a2bde0ab7a7/recipes/my-cookbook/baking-recipes/pudding_cookies.md)
+- [Simple Sugar Cookies](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/container-recipes/simple-sugar-cookies.md)
 - [Snowball Cookies](https://github.com/burghenby/recipe-archive/blob/3319d91b0d6cd8dd67cff3da82075a2bde0ab7a7/recipes/my-cookbook/baking-recipes/snowball_cookies.md)
 - [Wedding Cookies](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/wedding_cookies.md)
 
@@ -97,6 +116,13 @@
 
 #### PIE
 - [Coconut Cream Meringue Pie](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/coconut_cream_meringue_pie.md)
+
+#### PUDDING
+- [Popped Corn Pudding](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/popped-corn-pudding.md)
+
+#### SHERBET
+- [Cherry Sherbet](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/cherry-sherbet.md)
+- [Velvet Sherbet](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/velvet-sherbet.md)
 
 #### TRIFLE
 - [Easy Strawberry Shortcake Trifle](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/easy_strawberry_shortcake_trifle.md)
