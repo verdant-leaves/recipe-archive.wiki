@@ -8,15 +8,18 @@ For now, these are listed alphabetically until I have catalogued more cook book 
 
 ## General Reference
 - Baking Times
+- [Coconut Flakes](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/container-references/coconut_flakes.md)
 - Cooking Oils
 - [Crockpot References](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/references/crockpot_reference.md)
 - Grain to Water Rations
 - Leavening Agents with Salt
 - Meat Cut Uses
+- [Melting Chips/Morsels](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/container-references/melting_chips_morsels.md)
 - Plant Protein
 - Quick Bread Pans
 - Tea Brewing
 - Tea and Caffeine
+- 
 
 ## Substitutions
 

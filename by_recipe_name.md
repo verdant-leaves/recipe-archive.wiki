@@ -21,6 +21,7 @@ _**Unlinked Recipes have placeholder files and still need to be added**_
 - [Chicken and Sausage Jambalaya (post-2019)](https://github.com/burghenby/recipe-archive/blob/ca7e357e29b41fcc0425efafb562e5dbbde04c5f/recipes/container-recipes/chicken_sausage_jambalaya_2.md)
 - [Chicken-Alfredo Biscuit Bake](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/chicken_alfredo_biscuit_bake.md)
 - [Chicken-Potato Nugget Casserole](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/chicken_potato_nugget_casserole.md)
+- [Chicken Tortilla Chili](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/chicken_tortilla_chili.md)
 - Chinese Five Spice Cookies
 - Chocolate Cake
 - [Chocolate Chip Cookies - Base](https://github.com/burghenby/recipe-archive/blob/641b19045875abbb4884ad893c39f0354d42d040/recipes/my-cookbook/baking-recipes/foundation_chocolate_chip_cookies.md)
@@ -32,8 +33,12 @@ _**Unlinked Recipes have placeholder files and still need to be added**_
 - Citrus Bars
 - [Coconut Cream Meringue Pie](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/coconut_cream_meringue_pie.md)
 - [Cool and Creamy Mixed Berry Smoothie](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/cool_and_creamy_mixed_berry_smoothie.md)
+- [Corn Meal Mush](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/corn_meal_mush.md)
+- [Corn Muffins](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/corn_muffins.md)
 - Cream Cheese Frosting
 - [Crisps](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/crisps.md)
+- [Crispy Herbed Chicken](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/crispy_herbed_chicken.md)
+- [Crispy Herbed Fish](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/crispy_herbed_fish.md)
 - [Cucumber Sauce](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/cucumber-sauce.md)
 
 ## D
@@ -42,6 +47,7 @@ _**Unlinked Recipes have placeholder files and still need to be added**_
 
 ## E
 - [Easy Cheddar Chicken Potpie](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/cheddar_chicken_potpie.md)
+- [Easy Corn Bread](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/easy_corn_bread.md)
 - [Easy Strawberry Shortcake Trifle](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/easy_strawberry_shortcake_trifle.md)
 
 ## F
@@ -91,6 +97,7 @@ _**Unlinked Recipes have placeholder files and still need to be added**_
 - [Popped Corn Pudding](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/popped-corn-pudding.md)
 - [Premier White Chip Chocolate Cookies](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/white_chip_chocolate_cookies.md)
 - (Great Grandma's) Pumpkin Bread
+- [(Libby's Famous) Pumpkin Pie](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/libbys_famous_pumpkin_pie.md)
 - [Pudding Cookies](https://github.com/burghenby/recipe-archive/blob/3319d91b0d6cd8dd67cff3da82075a2bde0ab7a7/recipes/my-cookbook/baking-recipes/pudding_cookies.md)
 
 ## Q
@@ -118,6 +125,8 @@ _**Unlinked Recipes have placeholder files and still need to be added**_
 - [Tandoori Chicken Wrap](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/container-recipes/tandoori-chicken-wrap.md)
 - [Tasty Ramen Noodle Salad](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/ramen_noodle_salad.md)
 - [Teriyaki Pork Fried Rice Dinner](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/teriyaki_pork_fried_rice.md)
+- [Toll House Chocolate Chip Cookies](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/toll_house_chocolate_chip_cookies.md)
+- [Toll House Famous Fudge](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/toll_house_famous_fudge.md)
 
 ## U
 

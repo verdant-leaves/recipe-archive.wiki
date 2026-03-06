@@ -38,6 +38,8 @@
 - [Chicken and Sausage Jambalaya (pre-2019)](https://github.com/burghenby/recipe-archive/blob/ca7e357e29b41fcc0425efafb562e5dbbde04c5f/recipes/container-recipes/chicken_sausage_jambalaya_1.md)
 - [Chicken and Sausage Jambalaya (post-2019)](https://github.com/burghenby/recipe-archive/blob/ca7e357e29b41fcc0425efafb562e5dbbde04c5f/recipes/container-recipes/chicken_sausage_jambalaya_2.md)
 - [Chicken-Potato Nugget Casserole](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/chicken_potato_nugget_casserole.md)
+- [Chicken Tortilla Chili](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/chicken_tortilla_chili.md)
+- [Crispy Herbed Chicken](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/crispy_herbed_chicken.md)
 - [Easy Cheddar Chicken Potpie](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/cheddar_chicken_potpie.md)
 - [Quick Chicken Noodle Soup](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/quick_chicken_noodle_soup.md)
 - [Red and White Chili](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/red_white_chili.md)
@@ -55,11 +57,17 @@
 - ["Perfectly Chocolate" Chocolate Cake](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/perfectly_chocolate_chocolate_cake.md)
 - ["Perfectly Chocolate" Chocolate Frosting](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/perfectly_chocolate_chocolate_frosting.md)
 - ["Perfectly Chocolate" Hot Chocolate](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/perfectly_chocolate_hot_chocolate.md)
+- [Toll House Chocolate Chip Cookies](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/toll_house_chocolate_chip_cookies.md)
+- [Toll House Famous Fudge](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/toll_house_famous_fudge.md)
 #### COCONUT
 - [Chess Cakes](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/chess-cakes.md)
 - [Coconut Cream Meringue Pie](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/coconut_cream_meringue_pie.md)
 #### CORN
 - [Popped Corn Pudding](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/popped-corn-pudding.md)
+#### CORN MEAL
+- [Corn Meal Mush](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/corn_meal_mush.md)
+- [Corn Muffins](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/corn_muffins.md)
+- [Easy Corn Bread](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/easy_corn_bread.md)
 #### CRAB
 - [Steamed Crabs](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/steamed_crabs.md)
 #### CREAM CHEESE
@@ -75,6 +83,7 @@
 
 ## F
 #### FISH
+- [Crispy Herbed Fish](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/crispy_herbed_fish.md)
 - [Roasted Salmon Steak](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/container-recipes/roasted-salmon-steak.md)
 #### FLOUR
 - [Cake-Mix Cookies](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/cake_mix_to_cookie.md)
@@ -128,6 +137,8 @@
 #### PORK
 - [Spaghetti with Meatballs](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/container-recipes/spaghetti-w-meatballs.md)
 - [Teriyaki Pork Fried Rice Dinner](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/teriyaki_pork_fried_rice.md)
+#### PUMPKIN
+- [(Libby's Famous) Pumpkin Pie](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/libbys_famous_pumpkin_pie.md)
 #### PUDDING
 - [Pudding Cookies](https://github.com/burghenby/recipe-archive/blob/3319d91b0d6cd8dd67cff3da82075a2bde0ab7a7/recipes/my-cookbook/baking-recipes/pudding_cookies.md)
 
