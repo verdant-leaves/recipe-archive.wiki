@@ -1,6 +1,7 @@
 _**Unlinked Recipes have placeholder files and still need to be added**_
 
 ## A
+- [Air Fryer Tonkotsu](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/air_fryer_tonkotsu.md)
 - [Argo Gravy](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/argo_gravy.md)
 
 ## B
@@ -8,7 +9,10 @@ _**Unlinked Recipes have placeholder files and still need to be added**_
 - [Balsamic Chicken and Peppers](https://github.com/burghenby/recipe-archive/blob/5525fe29f297fd59ce12ee870b8c46d4692be9f5/recipes/recipe-cards/balsamic_chicken_and_peppers.md)
 - [Blueberry Coffee Cake](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/blueberry_coffee_cake.md)
 - [Breaded Chicken Cutlets with Sage](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/breaded_chicken_cutlets_sage.md)
+- [Breakfast Pizza](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/breakfast_pizza.md)
 - [Brown Sugar Cookies](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/brown_sugar_cookies.md)
+- [Brown Sugar Fudge](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/brown_sugar_peanut_butter_fudge.md)
+- [Butternut Pound Cake](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/butternut_pound_cake.md)
 
 ## C
 - [Cake-Mix Cookies](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/cake_mix_to_cookie.md)
@@ -16,21 +20,28 @@ _**Unlinked Recipes have placeholder files and still need to be added**_
 - [Cheese Sauce](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/cheese_sauce.md)
 - [Cherry Sherbet](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/cherry-sherbet.md)
 - [Chess Cakes](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/chess-cakes.md)
+- [Chewy Toffee Almond Bars](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/chewy_toffee_almod_bars.md)
 - [Chicken a la King](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/chicken_a_la_king.md)
 - [Chicken and Sausage Jambalaya (pre-2019)](https://github.com/burghenby/recipe-archive/blob/ca7e357e29b41fcc0425efafb562e5dbbde04c5f/recipes/container-recipes/chicken_sausage_jambalaya_1.md)
 - [Chicken and Sausage Jambalaya (post-2019)](https://github.com/burghenby/recipe-archive/blob/ca7e357e29b41fcc0425efafb562e5dbbde04c5f/recipes/container-recipes/chicken_sausage_jambalaya_2.md)
 - [Chicken-Alfredo Biscuit Bake](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/chicken_alfredo_biscuit_bake.md)
 - [Chicken-Potato Nugget Casserole](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/chicken_potato_nugget_casserole.md)
 - [Chicken Tortilla Chili](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/chicken_tortilla_chili.md)
-- Chinese Five Spice Cookies
+- [Chinese Five-Spice Cookies - Original](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/chinese_five_spice_almond_cookies_betty_crocker.md)
+- [Chinese Five-Spice Cookies - Mine](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/my-cookbook/baking-recipes/chinese_five_spice_almond_cookies.md)
+- [Chocolate Almond Macaroon Bars](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/chocolate_almond_macaroon_bars.md)
+- [Chocolate & Butterscotch Fudge](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/chocolate_butterscotch_fudge.md)
 - Chocolate Cake
 - [Chocolate Chip Cookies - Base](https://github.com/burghenby/recipe-archive/blob/641b19045875abbb4884ad893c39f0354d42d040/recipes/my-cookbook/baking-recipes/foundation_chocolate_chip_cookies.md)
 - (Grandma's) Chocolate Eclair Cake
 - Chocolate Fudge
+- [Chocolate Spreads Pie](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/chocolate_spreads_pie.md)
 - [Chunky Beef Vegetable Soup](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/chunky_beef_vegetable_soup.md)
-- [Chunky Chocolate Cookies](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/chunky_chocolate_cookies.md)
+- [Chunky Chocolate Cookies - Original](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/chunky_chocolate_cookies_pillsbury.md)
+- [Chunky Chocolate Cookies - Mine](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/chunky_chocolate_cookies.md)
 - [Chewy Cocoa Brownies](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/chewy_cocoa_brownies.md)
 - Citrus Bars
+- [Coca Fudge](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/coca_fudge.md)
 - [Coconut Cream Meringue Pie](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/coconut_cream_meringue_pie.md)
 - [Cool and Creamy Mixed Berry Smoothie](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/cool_and_creamy_mixed_berry_smoothie.md)
 - [Corn Meal Mush](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/corn_meal_mush.md)
@@ -52,7 +63,9 @@ _**Unlinked Recipes have placeholder files and still need to be added**_
 
 ## F
 - [Favorite Hot Chocolate](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/favorite_hot_chocolate.md)
+- [Filled Cookies](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/filled_cookies.md)
 - [Fruit Juice Knox Blox](https://github.com/burghenby/recipe-archive/blob/d858ea22914f0ebcdb35bfca3beb6b2a16263897/recipes/container-recipes/fruit_juice_knox_blox.md)
+- [Fudgey Special Dark Brownies](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/fudgey_special_dark_brownies.md)
 
 ## G
 - [(Slow Cooker) Game Day Chili (pre-2019)](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/game_day_chili_1.md)
@@ -78,7 +91,8 @@ _**Unlinked Recipes have placeholder files and still need to be added**_
 ## M
 - [Meringue](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/meringue.md)
 - [Mexican Beef Stew](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/mexican_beef_stew.md)
-- Molasses Crinkle Cookies
+- [Mini Chocolate Raspberry Cakes](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/mini_chocolate_raspberry_cakes.md)
+- [Molasses Crinkle Cookies](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/molasses_crinkle_cookies.md)
 
 ## N
 
@@ -90,11 +104,13 @@ _**Unlinked Recipes have placeholder files and still need to be added**_
 
 ## P
 - [Peach Whip](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/peach-whip.md)
+- [Peanut Butter Fudge](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/brown_sugar_peanut_butter_fudge.md)
 - ["Perfectly Chocolate" Chocolate Cake](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/perfectly_chocolate_chocolate_cake.md)
 - ["Perfectly Chocolate" Chocolate Frosting](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/perfectly_chocolate_chocolate_frosting.md)
 - ["Perfectly Chocolate" Hot Chocolate](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/perfectly_chocolate_hot_chocolate.md)
 - Pie Crusts
 - [Popped Corn Pudding](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/popped-corn-pudding.md)
+- [Potato Salad Dressing](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/potato_salad_dressing.md)
 - [Premier White Chip Chocolate Cookies](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/white_chip_chocolate_cookies.md)
 - (Great Grandma's) Pumpkin Bread
 - [(Libby's Famous) Pumpkin Pie](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/libbys_famous_pumpkin_pie.md)
@@ -104,6 +120,7 @@ _**Unlinked Recipes have placeholder files and still need to be added**_
 - [Quick Chicken Noodle Soup](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/recipe-cards/quick_chicken_noodle_soup.md)
 
 ## R
+- [Raisin Filling](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/raisin_filling.md)
 - [Red and White Chili](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/red_white_chili.md)
 - [Roasted Salmon Steak](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/container-recipes/roasted-salmon-steak.md)
 
@@ -127,6 +144,8 @@ _**Unlinked Recipes have placeholder files and still need to be added**_
 - [Teriyaki Pork Fried Rice Dinner](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/teriyaki_pork_fried_rice.md)
 - [Toll House Chocolate Chip Cookies](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/toll_house_chocolate_chip_cookies.md)
 - [Toll House Famous Fudge](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/toll_house_famous_fudge.md)
+- [Tonkatsu Donbur](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/tonkatsu_donbur.md)
+- [Tropical Smoothie](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/tropical_smoothie.md)
 
 ## U
 

@@ -3,6 +3,7 @@
 
 ## A
 #### APPLE
+- [Breakfast Pizza](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/breakfast_pizza.md)
 - [Fruit Juice Knox Blox](https://github.com/burghenby/recipe-archive/blob/d858ea22914f0ebcdb35bfca3beb6b2a16263897/recipes/container-recipes/fruit_juice_knox_blox.md)
 - [Glazed Cinnamon Apples](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/glazed_cinnamon_apples.md)
 
@@ -21,8 +22,10 @@
 - [Blueberry Coffee Cake](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/blueberry_coffee_cake.md)
 #### BROWN SUGAR
 - [Brown Sugar Cookies](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/brown_sugar_cookies.md)
+- [Brown Sugar / Peanut Butter Fudge](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/brown_sugar_peanut_butter_fudge.md)
 #### BROTH
 - [Argo Gravy](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/argo_gravy.md)
+- [Tonkatsu Donbur](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/tonkatsu_donbur.md)
 
 ## C
 #### CHEESE
@@ -50,10 +53,17 @@
 - [Hummus](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/misc-recipes/hummus.md)
 #### CHOCOLATE
 - [Chewy Cocoa Brownies](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/chewy_cocoa_brownies.md)
+- [Chocolate Almond Macaroon Bars](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/chocolate_almond_macaroon_bars.md)
+- [Chocolate & Butterscotch Fudge](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/chocolate_butterscotch_fudge.md)
 - [Chocolate Chip Cookies - Base](https://github.com/burghenby/recipe-archive/blob/641b19045875abbb4884ad893c39f0354d42d040/recipes/my-cookbook/baking-recipes/foundation_chocolate_chip_cookies.md)
-- [Chunky Chocolate Cookies](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/chunky_chocolate_cookies.md)
+- [Chocolate Spreads Pie](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/chocolate_spreads_pie.md)
+- [Chunky Chocolate Cookies - Original](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/chunky_chocolate_cookies_pillsbury.md)
+- [Chunky Chocolate Cookies - Mine](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/chunky_chocolate_cookies.md)
+- [Coca Fudge](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/coca_fudge.md)
 - [Double Chocolate Cookies](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/double_chocolate_cookies.md)
 - [Favorite Hot Chocolate](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/favorite_hot_chocolate.md)
+- [Fudgey Special Dark Brownies](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/fudgey_special_dark_brownies.md)
+- [Mini Chocolate Raspberry Cakes](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/mini_chocolate_raspberry_cakes.md)
 - ["Perfectly Chocolate" Chocolate Cake](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/perfectly_chocolate_chocolate_cake.md)
 - ["Perfectly Chocolate" Chocolate Frosting](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/perfectly_chocolate_chocolate_frosting.md)
 - ["Perfectly Chocolate" Hot Chocolate](https://github.com/burghenby/recipe-archive/blob/98a7d4149a775ba0b1ef6cfd86b3f2cb41ac3c70/recipes/container-recipes/perfectly_chocolate_hot_chocolate.md)
@@ -86,7 +96,9 @@
 - [Crispy Herbed Fish](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/crispy_herbed_fish.md)
 - [Roasted Salmon Steak](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/container-recipes/roasted-salmon-steak.md)
 #### FLOUR
+- [Butternut Pound Cake](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/butternut_pound_cake.md)
 - [Cake-Mix Cookies](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/cake_mix_to_cookie.md)
+- [Filled Cookies](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/filled_cookies.md)
 - [Old-Fashioned Biscuits](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/old_fashioned_biscuits.md)
 
 ## G
@@ -113,6 +125,9 @@
 - [Sweet & Sour Meatballs](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/sweet_sour_meatballs.md)
 #### MILK
 - [Popped Corn Pudding](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/popped-corn-pudding.md)
+- [Potato Salad Dressing](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/potato_salad_dressing.md)
+#### MOLASSES
+- [Molasses Crinkle Cookies](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/molasses_crinkle_cookies.md)
 
 ## N
 #### NUTS
@@ -130,13 +145,17 @@
 - [Shrimp and Tomatoes on Angel Hair](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/shrimp_and_tomatoes_on_angel_hair.md)
 #### PEACH
 - [Peach Whip](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/peach-whip.md)
+- [Tropical Smoothie](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/tropical_smoothie.md)
 #### PEAR
 - [Baked Pears](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/baked-pears.md)
 #### POPCORN
 - [Popped Corn Pudding](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/popped-corn-pudding.md)
 #### PORK
+- [Air Fryer Tonkotsu](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/air_fryer_tonkotsu.md)
 - [Spaghetti with Meatballs](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/container-recipes/spaghetti-w-meatballs.md)
 - [Teriyaki Pork Fried Rice Dinner](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/teriyaki_pork_fried_rice.md)
+#### POWDERED SUGAR
+- https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/my-cookbook/baking-recipes/chinese_five_spice_almond_cookies.md
 #### PUMPKIN
 - [(Libby's Famous) Pumpkin Pie](https://github.com/burghenby/recipe-archive/blob/aaa09caddca880a73a73c344f416296723565175/recipes/container-recipes/libbys_famous_pumpkin_pie.md)
 #### PUDDING
@@ -147,8 +166,11 @@
 ## R
 #### RAISIN
 - [Candy without Sugar](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/courier-gazette/1920/candy-without-sugar.md)
+- [Raisin Filling](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/cayde-collection/raisin_filling.md)
 #### RAMEN
 - [Tasty Ramen Noodle Salad](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/ramen_noodle_salad.md)
+#### RASPBERRY
+- [Mini Chocolate Raspberry Cakes](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/mini_chocolate_raspberry_cakes.md)
 
 ## S
 #### SALMON
@@ -165,6 +187,7 @@
 #### STRAWBERRY
 - [Easy Strawberry Shortcake Trifle](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/easy_strawberry_shortcake_trifle.md)
 #### SUGAR
+- [Chinese Five-Spice Cookies - Original](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/chinese_five_spice_almond_cookies_betty_crocker.md) 
 - [Meringue](https://github.com/burghenby/recipe-archive/blob/7520be64abe227e51e50b46289a22c0fd235cc29/recipes/container-recipes/meringue.md)
 - [Simple Sugar Cookies](https://github.com/burghenby/recipe-archive/blob/6bbf3a4d3105edf9cd051f4b8124c6422abf6b04/recipes/container-recipes/simple-sugar-cookies.md)
 - [Snowball Cookies](https://github.com/burghenby/recipe-archive/blob/3319d91b0d6cd8dd67cff3da82075a2bde0ab7a7/recipes/my-cookbook/baking-recipes/snowball_cookies.md)
@@ -172,6 +195,8 @@
 - [Wedding Cookies](https://github.com/burghenby/recipe-archive/blob/1a06f5895b478e111754db0f24798358dfd2a88a/recipes/my-cookbook/baking-recipes/wedding_cookies.md)
 
 ## T
+#### TOFFEE
+- [Chewy Toffee Almond Bars](https://github.com/burghenby/recipe-archive/blob/e750d909b70b60b8bb59f8158af14feb59330615/recipes/recipe-cards/chewy_toffee_almod_bars.md)
 
 ## U
 
